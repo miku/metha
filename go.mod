@@ -5,15 +5,15 @@ require (
 	github.com/briandowns/spinner v1.23.2
 	github.com/jinzhu/now v1.1.5
 	github.com/karrick/godirwalk v1.17.0
-	github.com/klauspost/compress v1.20.1
+	github.com/klauspost/compress v1.20.5
 	github.com/neurosnap/sentences v1.1.2
 	github.com/nytlabs/mxj v0.0.0-20140325221504-70c0faeef2e6
 	github.com/sethgrid/pester v1.2.0
 	github.com/sirupsen/logrus v1.10.2
 	github.com/spf13/cobra v1.10.2
-	github.com/spf13/pflag v1.0.10
-	golang.org/x/net v0.59.0
-	golang.org/x/term v0.46.0
+	github.com/spf13/pflag v1.1.0
+	golang.org/x/net v0.63.0
+	golang.org/x/term v0.48.0
 	golang.org/x/time v0.16.0
 )
 
@@ -23,8 +23,8 @@ require (
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
-	golang.org/x/sys v0.48.0 // indirect
-	golang.org/x/text v0.42.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 )
 
 go 1.26.0
