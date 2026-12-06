@@ -333,4 +333,6 @@ of metadata via HTTP. -- [Interweaving OAI-PMH Data Sources with the Linked Data
 
 ## Agentic data analysis
 
+A rendered 18min trace of [Q3.8FN](https://huggingface.co/Qwen/Qwen3.8-Flash-Next), using [pi](https://pi.dev/) on a [FWD](https://frame.work/de/en/desktop).
+
 [![](static/repo.gif)](extra/notes/2026-12-06-repo-coverage.md)
