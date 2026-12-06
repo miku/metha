@@ -333,4 +333,4 @@ of metadata via HTTP. -- [Interweaving OAI-PMH Data Sources with the Linked Data
 
 ## Agentic data analysis
 
-![](static/repo.gif)
+[![](static/repo.gif)](extra/notes/2026-12-06-repo-coverage.md)
