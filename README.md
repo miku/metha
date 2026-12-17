@@ -28,7 +28,7 @@ $ metha migrate --rm # to remove the previous files after migration is fully don
 The metha command line tool can gather information on OAI-PMH endpoints and
 harvest data incrementally. The goal of metha is to simplify data access.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20804433.svg)](https://zenodo.org/badge/latestdoi/56384577) [![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+[![DOI](static/zenodo.20804433.svg)](https://zenodo.org/badge/latestdoi/56384577) [![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 
 The metha tool has been developed for [project finc](https://finc.info) at
 [Leipzig University Library](https://ub.uni-Leipzig.de) ([lab](https://lab.ub.uni-leipzig.de/metha/)).
